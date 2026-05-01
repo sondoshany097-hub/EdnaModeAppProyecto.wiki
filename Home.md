@@ -1,14 +1,25 @@
-# Manual de Usuario – Edna Moda App
+# Edna Moda App
 
-Bienvenido al manual de usuario de la aplicación de gestión de citas del taller Edna Moda.
+## Descripción:
+Edna Moda App es una aplicación de escritorio desarrollada en Java que permite gestionar las citas del taller de diseño de trajes.
 
-Esta guía explica cómo instalar, configurar y usar la aplicación paso a paso.
+La aplicación sustituye la organización manual por una herramienta informática que permite administrar clientes, trajes, talleres y citas de forma rápida y segura.
 
-## Contenido
-- Introducción
-- Requisitos del sistema
-- Instalación
-- Inicio de sesión
-- Uso de la aplicación
-- Preguntas frecuentes
-- Soporte
+---
+
+# Tecnologías usadas
+- Java (JDK)
+- MySQL
+- JDBC
+- Eclipse IDE
+- Figma
+- GitHub
+
+---
+
+# Navegación rápida
+- [[Manual-de-Usuario]]
+- [[Guia-de-Instalacion]]
+- [[FAQ]]
+
+Empieza por la guía de instalación si quieres ejecutar la app.
