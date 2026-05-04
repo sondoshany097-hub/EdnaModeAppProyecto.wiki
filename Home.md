@@ -23,4 +23,5 @@ La aplicación sustituye la organización manual por una herramienta informátic
 - [[Guia-de-Instalacion]]
 - [[FAQ]]
 
+
 Empieza por la guía de instalación si quieres ejecutar la app.
