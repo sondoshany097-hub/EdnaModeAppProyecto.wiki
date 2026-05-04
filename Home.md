@@ -19,7 +19,7 @@ La aplicación sustituye la organización manual por una herramienta informátic
 ---
 
 # Navegación rápida
-- [[Introducción]]
+
 - [[Manual-de-Usuario]]
 - [[Guia-de-Instalacion]]
 - [[Instalación]]
