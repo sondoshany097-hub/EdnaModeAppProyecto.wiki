@@ -56,7 +56,7 @@ Permite:
 - Eliminar citas
 - Ver agenda
 
-⚠️ Restricción importante:
+Restricción importante:
 Debe existir 1 hora de margen entre citas de héroes y villanos.
 
 <img width="954" height="556" alt="Screenshot 2026-05-01 at 19 44 12" src="https://github.com/user-attachments/assets/b796dd4d-6467-4db0-b61d-33a5ce15c264" />
