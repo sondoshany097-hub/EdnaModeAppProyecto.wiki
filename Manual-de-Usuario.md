@@ -1,4 +1,9 @@
-# Manual de Usuario Esta guía explica cómo utilizar la aplicación paso a paso. --- # Inicio de sesión Al abrir la aplicación aparece la ##pantalla de login.
+# Manual de Usuario 
+
+Esta guía explica cómo utilizar la aplicación paso a paso. 
+--- 
+
+# Inicio de sesión Al abrir la aplicación aparece la ##pantalla de login.
 El usuario debe introducir:
 - Usuario 
 - Contraseña
