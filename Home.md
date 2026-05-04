@@ -22,7 +22,9 @@ La aplicación sustituye la organización manual por una herramienta informátic
 - [[Introducción]]
 - [[Manual-de-Usuario]]
 - [[Guia-de-Instalacion]]
+- [[Instalación]]
 - [[FAQ]]
+- [[Soporte]]
 
 
 Empieza por la guía de instalación si quieres ejecutar la app.
