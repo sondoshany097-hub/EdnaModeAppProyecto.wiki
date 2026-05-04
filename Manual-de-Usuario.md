@@ -1,71 +1,81 @@
-# Manual de Usuario
+#Gestión de Clientes
+Esta pantalla permite visualizar y administrar todos los clientes registrados en el sistema.
+--Pantalla de gestión
+<img width="860" height="536" alt="Screenshot 2026-05-04 at 11 42 39" src="https://github.com/user-attachments/assets/df03cfc9-623b-4ae5-9ee3-7bb5d7ce0cac" />
+En esta vista el usuario puede consultar, buscar y seleccionar clientes.
 
-Esta guía explica cómo utilizar la aplicación paso a paso.
+--Buscador y filtros
+Buscar → localizar clientes por nombre
+Tipo → filtrar por héroes o villanos
+Filtrar → aplicar filtro
+Trajes → acceder a los trajes del cliente
 
----
+--Tabla de clientes
+Muestra:
+Nombre
+Superpoder
+Colores
+Tipo
 
-#  Inicio de sesión
-Al abrir la aplicación aparece la pantalla de login.
+-- Acciones disponibles
+Nuevo → crear cliente
+Editar → modificar cliente seleccionado
+Borrar → eliminar cliente
+Volver → regresar al menú principal
 
-El usuario debe introducir:
-- Usuario
-- Contraseña
+##Formulario de cliente
+<img width="671" height="568" alt="Screenshot 2026-05-04 at 11 42 46" src="https://github.com/user-attachments/assets/849055d9-9fdd-4f75-804c-bb82a31cded1" />
+Se abre al pulsar Nuevo o Editar.
+Campos del formulario
+Nombre del cliente
+Superpoder
+Colores
+Tipo (HÉROE / VILLANO)
+Estado de trajes (Diseño / Costura / Taller)
+Nombre del traje
 
-<img width="491" height="648" alt="Screenshot 2026-05-01 at 19 41 20" src="https://github.com/user-attachments/assets/48244992-d87c-4ac3-9846-ed0082aa3710" />
+--Botones
+Guardar → guarda cambios
+Cancelar → cierra sin guardar
 
----
-Descripción Tras iniciar sesión, el usuario accede al menú principal, desde donde puede navegar a todas las funcionalidades de la aplicación Edna Moda. El menú está compuesto por los siguientes botones:
 
+
+##Gestión de Trajes
+-Pantalla de gestión
+![alt](url)
+Desde aquí se visualizan y administran los trajes.
+Acciones disponibles
+Crear traje
+Editar traje
+Eliminar traje
+📝 Formulario de traje
+<img src="URL_FORM_TRAJE" width="600">
+Campos
 Cliente
-Cita
-Trajes
-Talleres
-Log out
-<img width="690" height="482" alt="Screenshot 2026-05-04 at 11 35 54" src="https://github.com/user-attachments/assets/acc52604-a508-474d-9a76-7e11a59aa35e" />
----
-
-# Gestión de clientes
-Permite:
-- Crear clientes
-- Editar clientes
-- Eliminar clientes
-- Consultar listado
-
-Consejo: Completar todos los campos antes de guardar.
-
-<img width="879" height="548" alt="Screenshot 2026-05-01 at 19 42 23" src="https://github.com/user-attachments/assets/46a9c6b3-8efe-4db5-b6a8-ad53057a4e68" />
-
----
-
-# Gestión de trajes
-Permite:
-- Crear trajes asociados a clientes
-- Cambiar estado del traje:
-  - Diseño
-  - Costura
-  - Taller
-
-<img width="1056" height="615" alt="Screenshot 2026-05-01 at 19 42 53" src="https://github.com/user-attachments/assets/a8d3939e-3f41-4cb0-9b2a-d1af8757a191" />
-
----
-
-# Gestión de talleres
+Nombre del traje
+Estado (Diseño / Costura / Taller)
+Botones
+Guardar
+Cancelar
+🧵 Gestión de Talleres
+🖥️ Pantalla de gestión
+<img src="URL_GESTION_TALLERES" width="900">
 Permite administrar las salas del estudio.
-
-<img width="853" height="537" alt="Screenshot 2026-05-01 at 19 43 26" src="https://github.com/user-attachments/assets/a90b4985-a144-43a1-bad9-7042434ef4a5" />
-
----
-
-# Gestión de citas
-Es la funcionalidad principal.
-
-Permite:
-- Crear citas
-- Modificar citas
-- Eliminar citas
-- Ver agenda
-
-Restricción importante:
-Debe existir 1 hora de margen entre citas de héroes y villanos.
-
-<img width="954" height="556" alt="Screenshot 2026-05-01 at 19 44 12" src="https://github.com/user-attachments/assets/b796dd4d-6467-4db0-b61d-33a5ce15c264" />
+📝 Formulario de taller
+<img src="URL_FORM_TALLER" width="600">
+Campos
+Nombre del taller
+Capacidad
+Disponibilidad
+📅 Gestión de Citas
+🖥️ Pantalla de gestión
+<img src="URL_GESTION_CITAS" width="900">
+Permite visualizar la agenda y citas.
+-Debe existir 1 hora entre citas de héroes y villanos.
+##Formulario de cita
+<img width="687" height="586" alt="Screenshot 2026-05-04 at 11 37 41" src="https://github.com/user-attachments/assets/55f8b9ee-6f2c-4ad3-95ec-aaf12b779d2c" />
+Campos
+Cliente
+Taller
+Fecha
+Hora
