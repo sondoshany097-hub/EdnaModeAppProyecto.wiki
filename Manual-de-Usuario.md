@@ -14,6 +14,15 @@ El usuario debe introducir:
 <img width="491" height="648" alt="Screenshot 2026-05-01 at 19 41 20" src="https://github.com/user-attachments/assets/48244992-d87c-4ac3-9846-ed0082aa3710" />
 
 ---
+Descripción Tras iniciar sesión, el usuario accede al menú principal, desde donde puede navegar a todas las funcionalidades de la aplicación Edna Moda. El menú está compuesto por los siguientes botones:
+
+Cliente
+Cita
+Trajes
+Talleres
+Log out
+<img width="690" height="482" alt="Screenshot 2026-05-04 at 11 35 54" src="https://github.com/user-attachments/assets/acc52604-a508-474d-9a76-7e11a59aa35e" />
+---
 
 # Gestión de clientes
 Permite:
