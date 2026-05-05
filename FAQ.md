@@ -11,7 +11,7 @@
 
 ---
 
-# Créditos
-Proyecto desarrollado por estudiantes de 1º DAW.
+# Sondos Hany
+Proyecto desarrollado  por Sondos Hany de 1º DAW.
 
 Aplicación creada con fines educativos.
