@@ -7,4 +7,4 @@ Esta guía explica cómo utilizar la aplicación paso a paso.
 - [[Gestión de Clientes]]
 - [[Gestión de Trajes]]
 - [[Gestión de Talleres]]
-- [[Gestión de Citas]
+- [[Gestión de Citas]]
