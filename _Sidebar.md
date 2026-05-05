@@ -15,6 +15,6 @@
 
 ## Ayuda
 - [FAQ](FAQ)
-- [Soporte](Soporte)
+
 
 ---
